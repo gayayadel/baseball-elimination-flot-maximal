@@ -1,0 +1,12 @@
+# Systeme / editeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Java
+*.class
+bin/
+out/
+.metadata/
